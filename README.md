@@ -28,6 +28,19 @@
     - [Distribution styles](https://docs.aws.amazon.com/redshift/latest/dg/c_choosing_dist_sort.html)
     - [Choose the best distribution style](https://docs.aws.amazon.com/redshift/latest/dg/c_best-practices-best-dist-key.html)
     - Compressao
-        - [ANALYZE COMPRESSION](https://docs.aws.amazon.com/redshift/latest/dg/
+        - [ANALYZE COMPRESSION](https://docs.aws.amazon.com/redshift/latest/dg/)
         - [Compression encodings](https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html)
     - [Superusers](https://docs.aws.amazon.com/redshift/latest/dg/r_superusers.html)
+### Links do dia 2
+- [Precos de datasync](https://aws.amazon.com/datasync/pricing/)
+- [Snowball edge descontinuado desde novembro de 2025](https://aws.amazon.com/blogs/storage/aws-snow-device-updates/), indicando o uso de DataSync ou [Data Transfer terminal](https://aws.amazon.com/data-transfer-terminal/faqs/)
+- [Servicos e recursos da AWS disponiveis por regiao](https://builder.aws.com/build/capabilities/explore?tab=service-feature)
+- Ainda no meio de 2022, anuncio de EMR serverless: [Available – Run Big Data Applications without Managing Servers](https://aws.amazon.com/blogs/aws/amazon-emr-serverless-now-generally-available-run-big-data-applications-without-managing-servers/)
+- [Sintaxe do comando merge](https://docs.aws.amazon.com/redshift/latest/dg/r_MERGE.html)
+- [Fontes de dados disponiveis para o comando COPY](https://docs.aws.amazon.com/redshift/latest/dg/r_COPY.html#r_COPY-syntax-overview-data-source)
+- [Amazon Redshift best practices for loading data](https://docs.aws.amazon.com/redshift/latest/dg/c_loading-data-best-practices.html)
+- [Understand data delivery in Amazon Data Firehose](https://docs.aws.amazon.com/firehose/latest/dev/basic-deliver.html)
+- [Materialized view no redshift](https://docs.aws.amazon.com/redshift/latest/dg/materialized-view-overview.html)
+- [Understanding and optimizing materialized views in Amazon Redshift](https://aws.amazon.com/blogs/big-data/understanding-and-optimizing-materialized-views-in-amazon-redshift/)
+- [Break data silos and stream your CDC data with Amazon Redshift streaming and Amazon MSK](https://aws.amazon.com/blogs/big-data/break-data-silos-and-stream-your-cdc-data-with-amazon-redshift-streaming-and-amazon-msk/)
+- [Database Migration Step-by-Step Walkthroughs](https://docs.aws.amazon.com/dms/latest/sbs/dms-sbs-welcome.html)
