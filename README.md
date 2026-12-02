@@ -22,3 +22,12 @@
     - [Grant](https://docs.aws.amazon.com/redshift/latest/dg/r_GRANT.html), atenção aos vários exemplos
     - [Role-based access control (RBAC)](https://docs.aws.amazon.com/redshift/latest/dg/t_Roles.html)
     - [Amazon Redshift system-defined roles](https://docs.aws.amazon.com/redshift/latest/dg/r_roles-default.html)
+    - [Data types](https://docs.aws.amazon.com/redshift/latest/dg/c_Supported_data_types.html)
+    - [SUPER type](https://docs.aws.amazon.com/redshift/latest/dg/r_SUPER_type.html)
+    - [Semi-structured data in Amazon Redshift](https://docs.aws.amazon.com/redshift/latest/dg/super-overview.html)
+    - [Distribution styles](https://docs.aws.amazon.com/redshift/latest/dg/c_choosing_dist_sort.html)
+    - [Choose the best distribution style](https://docs.aws.amazon.com/redshift/latest/dg/c_best-practices-best-dist-key.html)
+    - Compressao
+        - [ANALYZE COMPRESSION](https://docs.aws.amazon.com/redshift/latest/dg/
+        - [Compression encodings](https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html)
+    - [Superusers](https://docs.aws.amazon.com/redshift/latest/dg/r_superusers.html)
