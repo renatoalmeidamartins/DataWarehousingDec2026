@@ -74,3 +74,8 @@
     - [Announcing 30-minute timeout for on-demand AWS Lambda Event Functions](https://aws.amazon.com/blogs/compute/announcing-30-minute-timeout-for-on-demand-aws-lambda-event-functions/)
     - [Announcing AWS Lambda Function URLs: Built-in HTTPS Endpoints for Single-Function Microservices](https://aws.amazon.com/blogs/aws/announcing-aws-lambda-function-urls-built-in-https-endpoints-for-single-function-microservices/)
     - [Announcing AWS Lambda Web Functions](https://aws.amazon.com/blogs/aws/announcing-aws-lambda-web-functions-for-fast-consistent-web-app-performance-anywhere/)
+    - [Disaster recovery options in the cloud](https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html)
+    - [Enable Multi-AZ deployments for your Amazon Redshift data warehouse](https://aws.amazon.com/blogs/big-data/enable-multi-az-deployments-for-your-amazon-redshift-data-warehouse/)
+    - [Encrypt global data client-side with AWS KMS multi-Region keys](https://aws.amazon.com/blogs/security/encrypt-global-data-client-side-with-aws-kms-multi-region-keys/)
+    - Introduzido no começo de 2025: [AWS Backup introduces support for Amazon Redshift Serverless](https://aws.amazon.com/about-aws/whats-new/2025/04/aws-backup-amazon-redshift-serverless/)
+    - [Amazon Redshift multi-Region disaster recovery](https://aws.amazon.com/blogs/big-data/amazon-redshift-multi-region-disaster-recovery/)
