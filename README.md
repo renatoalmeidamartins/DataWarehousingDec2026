@@ -79,3 +79,8 @@
     - [Encrypt global data client-side with AWS KMS multi-Region keys](https://aws.amazon.com/blogs/security/encrypt-global-data-client-side-with-aws-kms-multi-region-keys/)
     - Introduzido no começo de 2025: [AWS Backup introduces support for Amazon Redshift Serverless](https://aws.amazon.com/about-aws/whats-new/2025/04/aws-backup-amazon-redshift-serverless/)
     - [Amazon Redshift multi-Region disaster recovery](https://aws.amazon.com/blogs/big-data/amazon-redshift-multi-region-disaster-recovery/)
+    - [SQL query processing in Amazon Redshift](https://docs.aws.amazon.com/prescriptive-guidance/latest/query-lifecycle-redshift/query-processing.html)
+    - [Analyze](https://docs.aws.amazon.com/redshift/latest/dg/t_Analyzing_tables.html) é executado automaticamente por padrão, podendo ser desligado. Historico de execução se mantem em [STL_ANALYZE](https://docs.aws.amazon.com/redshift/latest/dg/r_STL_ANALYZE.html)
+    - [Creating and interpreting a query plan](https://docs.aws.amazon.com/redshift/latest/dg/c-the-query-plan.html)
+    - Introduzido em agosto de 2026: [Amazon Redshift introduces long-term system table retention with Amazon S3 Tables integration](https://aws.amazon.com/about-aws/whats-new/2026/08/redshift-long-term-system-table-retention/)
+    - [Long-term system tables retention in Amazon Redshift with Amazon S3 Tables](https://aws.amazon.com/blogs/big-data/long-term-system-tables-retention-in-amazon-redshift-with-amazon-s3-tables/)
