@@ -84,3 +84,13 @@
     - [Creating and interpreting a query plan](https://docs.aws.amazon.com/redshift/latest/dg/c-the-query-plan.html)
     - Introduzido em agosto de 2026: [Amazon Redshift introduces long-term system table retention with Amazon S3 Tables integration](https://aws.amazon.com/about-aws/whats-new/2026/08/redshift-long-term-system-table-retention/)
     - [Long-term system tables retention in Amazon Redshift with Amazon S3 Tables](https://aws.amazon.com/blogs/big-data/long-term-system-tables-retention-in-amazon-redshift-with-amazon-s3-tables/)
+### Links do dia 4
+- [Concurrency scaling](https://docs.aws.amazon.com/redshift/latest/dg/concurrency-scaling.html)
+- [Workload management](https://docs.aws.amazon.com/redshift/latest/mgmt/workload-mgmt-config.html)
+- [Preços de redshift](https://aws.amazon.com/redshift/pricing/), em especial para observar que "Each cluster earns up to one hour of free Concurrency Scaling credits per day, which is sufficient for 97% of customers. This enables you to provide consistently fast performance, even with thousands of concurrent queries and users. You simply pay a per-second on-demand rate for usage that exceeds the free credits"
+- [Choose the best distribution style](https://docs.aws.amazon.com/redshift/latest/dg/c_best-practices-best-dist-key.html)
+- [Automatic table optimization](https://docs.aws.amazon.com/redshift/latest/dg/t_Creating_tables.html)
+- [WLM query monitoring rules](https://docs.aws.amazon.com/redshift/latest/dg/cm-c-wlm-query-monitoring-rules.html#cm-c-wlm-query-monitoring-metrics)
+- [Query priority](https://docs.aws.amazon.com/redshift/latest/dg/query-priority.html)
+- [Amazon Redshift Advisor recommendations](https://docs.aws.amazon.com/redshift/latest/dg/advisor-recommendations.html)
+- [Amazon Redshift: Monitoring and troubleshooting query performance using system tables](https://repost.aws/articles/AR58IPQ86FSFOHH42GOTgBlg/amazon-redshift-monitoring-and-troubleshooting-query-performance-using-system-tables)
