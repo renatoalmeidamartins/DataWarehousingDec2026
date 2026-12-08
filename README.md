@@ -2,6 +2,10 @@
 
 ## Acesso a material, laboratorio e pesquisa
 - [Labs e material](https://us-east-1.student.classrooms.aws.training/class/ilt%23gP2yRtZLjVHjKXxRPpQvQT)
+- [Pesquisa de satisfação](https://myclass.skillbuilder.aws), a classe está na lista de "classes concluidas". Ali está o botão de avaliação.
+## Meus dados de contato
+- [Linkedin](https://www.linkedin.com/in/renatodealmeidamartins)
+- renatoalmeidamartins@gmail.com
 ## Links do curso
 ### Links do dia 1
 - [What’s the Difference Between an ACID and a BASE Database?](https://aws.amazon.com/compare/the-difference-between-acid-and-base-database/)
@@ -109,3 +113,4 @@
 - [Data Management at Scale: Modern Data Architecture with Data Mesh and Data Fabric](https://www.amazon.com/Data-Management-Scale-Modern-Architecture/dp/1098138864)
 - [Creating datashares](https://docs.aws.amazon.com/redshift/latest/dg/datashare-creation.html)
 - [Understand the hyperparameter tuning strategies available in Amazon SageMaker AI](https://docs.aws.amazon.com/sagemaker/latest/dg/automatic-model-tuning-how-it-works.html)
+- [Getting started with Amazon Redshift ML](https://docs.aws.amazon.com/redshift/latest/dg/getting-started-machine-learning.html#cluster-setup)
