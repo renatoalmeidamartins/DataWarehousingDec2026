@@ -100,3 +100,4 @@
 - [Redshift Spectrum e Lake Formation](https://docs.aws.amazon.com/redshift/latest/dg/spectrum-lake-formation.html)
 - [Setting Up Manual Remediation for AWS Config](https://docs.aws.amazon.com/config/latest/developerguide/setup-manualremediation.html)
 - [Orchestrate an end-to-end ETL pipeline using Amazon S3, AWS Glue, and Amazon Redshift Serverless with Amazon MWAA](https://aws.amazon.com/blogs/big-data/orchestrate-an-end-to-end-etl-pipeline-using-amazon-s3-aws-glue-and-amazon-redshift-serverless-with-amazon-mwaa/)
+- [Implement data warehousing solution using dbt on Amazon Redshift](https://aws.amazon.com/blogs/big-data/implement-data-warehousing-solution-using-dbt-on-amazon-redshift/)
