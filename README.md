@@ -3,7 +3,7 @@
 ## Acesso a material, laboratorio e pesquisa
 - [Labs e material](https://us-east-1.student.classrooms.aws.training/class/ilt%23gP2yRtZLjVHjKXxRPpQvQT)
 ## Links do curso
-### Dia 1
+### Links do dia 1
 - [What’s the Difference Between an ACID and a BASE Database?](https://aws.amazon.com/compare/the-difference-between-acid-and-base-database/)
 - [Dynamo: Amazon’s Highly Available Key-value Store](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf)
 - [Announcing AWS Well-Architected Agent, an AI-powered intelligence to optimize your cloud environment (preview)](https://aws.amazon.com/blogs/aws/announcing-aws-well-architected-agent-an-ai-powered-intelligence-to-optimize-your-cloud-environment-preview/)
@@ -101,3 +101,11 @@
 - [Setting Up Manual Remediation for AWS Config](https://docs.aws.amazon.com/config/latest/developerguide/setup-manualremediation.html)
 - [Orchestrate an end-to-end ETL pipeline using Amazon S3, AWS Glue, and Amazon Redshift Serverless with Amazon MWAA](https://aws.amazon.com/blogs/big-data/orchestrate-an-end-to-end-etl-pipeline-using-amazon-s3-aws-glue-and-amazon-redshift-serverless-with-amazon-mwaa/)
 - [Implement data warehousing solution using dbt on Amazon Redshift](https://aws.amazon.com/blogs/big-data/implement-data-warehousing-solution-using-dbt-on-amazon-redshift/)
+### Links do dia 5
+- [Introducing enhanced custom event buses in Amazon EventBridge for enterprise-scale event-driven applications](https://aws.amazon.com/blogs/aws/introducing-enhanced-custom-event-buses-in-amazon-eventbridge-for-enterprise-scale-event-driven-applications/)
+- [Built-in algorithms and pretrained models in Amazon SageMaker](https://docs.aws.amazon.com/sagemaker/latest/dg/algos.html)
+- [Amazon SageMaker Autopilot – Automatically Create High-Quality Machine Learning Models With Full Control And Visibility](https://aws.amazon.com/blogs/aws/amazon-sagemaker-autopilot-fully-managed-automatic-machine-learning/)
+- Comando SQL: [CREATE MODEL](https://docs.aws.amazon.com/redshift/latest/dg/r_CREATE_MODEL.html)
+- [Data Management at Scale: Modern Data Architecture with Data Mesh and Data Fabric](https://www.amazon.com/Data-Management-Scale-Modern-Architecture/dp/1098138864)
+- [Creating datashares](https://docs.aws.amazon.com/redshift/latest/dg/datashare-creation.html)
+- [Understand the hyperparameter tuning strategies available in Amazon SageMaker AI](https://docs.aws.amazon.com/sagemaker/latest/dg/automatic-model-tuning-how-it-works.html)
